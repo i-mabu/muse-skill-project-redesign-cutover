@@ -1,0 +1,5 @@
+name: "project_redesign_cutover"
+title: "Project Redesign and Production Cutover"
+description: "Redesign a personal software project into a public-ready replacement and carry the work through parallel running and production cutover when asked to rebuild or redesign a project, following Repository and Organization Cleanup for repository and account cleanup in the same job."
+category: "Work and knowledge"
+include_in_prompt: true
