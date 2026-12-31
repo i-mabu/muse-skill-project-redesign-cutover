@@ -1,13 +1,13 @@
 # 🔄 Project Redesign and Production Cutover
 
-[日本語](README.ja.md)
+[English](README.en.md) | [日本語](README.md)
 
-A Muse skill for redesigning a software project into a public-ready replacement and carrying it through parallel running to production cutover: full inventory and parity tracking, separate milestones for push, publication, release, and cutover, verification beyond passing tests, and a rollback path kept until cleanup is approved.
+ソフトウェアプロジェクトを公開できる形へ再設計し、並行稼働を経て本番切替まで進めるためのClaude Skillです。全体の棚卸しと互換性一覧、push・公開・リリース・切替を分けた節目管理、テスト通過を超えた検証、整理の承認まで残すロールバック経路を扱います。
 
-## Usage
+## 使い方
 
-Install this repository as a Muse custom skill (a directory containing `SKILL.md` and `skill.yaml`), then ask Muse for work in this area; the skill's `description` in `skill.yaml` decides when it is loaded.
+このリポジトリをClaudeのカスタムSkill（`SKILL.md` と `skill.yaml` を含むディレクトリ）として配置し、この分野の作業を依頼してください。読み込みの判断は `skill.yaml` の `description` で行われます。
 
-## License
+## ライセンス
 
-MIT License. See [LICENSE](LICENSE).
+MITライセンスです。詳細は [LICENSE](LICENSE) を参照してください。
